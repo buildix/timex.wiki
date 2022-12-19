@@ -3,10 +3,6 @@
 
 ## TiMEX - calendar plugin for [filament](https://github.com/filamentphp/filament)
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/buildix/timex.svg?style=flat-square)](https://packagist.org/packages/buildix/timex)
-[![Total Downloads](https://img.shields.io/packagist/dt/buildix/timex.svg?style=flat-square)](https://packagist.org/packages/buildix/timex)
-
-
 <img width="1865" alt="TiMEX-Main" src="https://user-images.githubusercontent.com/2136612/206989777-fe169c5b-147a-450a-bd98-2df67eda8989.png">
 
 | Mobile view 1                                                                                                                                                          | Mobile view 2                                                                                                                                                          | Mobile view 3                                                                                                                                                          |
