@@ -13,16 +13,6 @@
 |------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <img width="582" alt="Снимок экрана 2022-12-12 в 10 45 08" src="https://user-images.githubusercontent.com/2136612/206991069-3a8f8d49-f421-49df-a4b8-2a681a6b4a9d.png"> | <img width="582" alt="Снимок экрана 2022-12-12 в 10 45 13" src="https://user-images.githubusercontent.com/2136612/206991086-8ce8adf3-9519-431e-a145-acb5a4d4f309.png"> | <img width="582" alt="Снимок экрана 2022-12-12 в 10 45 32" src="https://user-images.githubusercontent.com/2136612/206991096-d063dc90-ba2e-479b-b3c6-1a0b467c2ea2.png"> |
 
-## Installation & use
-<!-- TOC -->
-* [Installation](docs/01-install.md)
-* [Config](docs/02-config.md)
-* [Page configuration](docs/03-page.md)
-* [Buttons configuration](docs/04-buttons.md)
-* [Filament resource configuration](docs/05-resource.md)
-* [TiMEX Categories configuration](docs/06-categories.md)
-<!-- TOC -->
-
 ## Demo
 
 [![buildix-timex demo](https://img.youtube.com/vi/ojtwJvEU-RI/0.jpg)](https://www.youtube.com/watch?v=ojtwJvEU-RI)
